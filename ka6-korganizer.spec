@@ -1,18 +1,18 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeappsver	26.08.3
+%define		kdeappsver	26.12.0
 %define		kframever	6.29.0
 %define		qtver		5.15.2
 %define		kaname		korganizer
 Summary:	korganizer
 Name:		ka6-%{kaname}
-Version:	26.08.3
-Release:	2
+Version:	26.12.0
+Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Applications
 Source0:	https://download.kde.org/stable/release-service/%{kdeappsver}/src/%{kaname}-%{version}.tar.xz
-# Source0-md5:	439c248838312b390ad17f3d6aec4cd3
+# Source0-md5:	91e06d77a629af9779bdaa733eb8c83e
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel >= %{qtver}
 BuildRequires:	Qt6DBus-devel
@@ -30,7 +30,6 @@ BuildRequires:	ka6-akonadi-search-devel >= %{kdeappsver}
 BuildRequires:	ka6-calendarsupport-devel >= %{kdeappsver}
 BuildRequires:	ka6-eventviews-devel >= %{kdeappsver}
 BuildRequires:	ka6-incidenceeditor-devel >= %{kdeappsver}
-BuildRequires:	ka6-kcalutils-devel >= %{kdeappsver}
 BuildRequires:	ka6-kidentitymanagement-devel >= %{kdeappsver}
 BuildRequires:	ka6-kldap-devel >= %{kdeappsver}
 BuildRequires:	ka6-kmailtransport-devel >= %{kdeappsver}
@@ -166,6 +165,7 @@ rm -rf $RPM_BUILD_ROOT
 %{_libdir}/qt6/plugins/pim6/kontact/kontact_todoplugin.so
 %dir %{_libdir}/qt6/plugins/pim6/korganizer
 %{_libdir}/qt6/plugins/pim6/korganizer/datenums.so
+%{_libdir}/qt6/plugins/pim6/korganizer/hebrew.so
 %{_libdir}/qt6/plugins/pim6/korganizer/lunarphases.so
 %{_libdir}/qt6/plugins/pim6/korganizer/picoftheday.so
 %{_libdir}/qt6/plugins/pim6/korganizer/thisdayinhistory.so
